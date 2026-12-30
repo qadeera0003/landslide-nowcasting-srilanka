@@ -1,0 +1,49 @@
+column,role
+cell_id,ID / location / grouping
+row,ID / location / grouping
+col,ID / location / grouping
+x,ID / location / grouping
+y,ID / location / grouping
+lon,ID / location / grouping
+lat,ID / location / grouping
+district,ID / location / grouping
+ds_key,ID / location / grouping
+block_5km,ID / location / grouping
+label,TARGET (dependent variable)
+elevation_m,predictor
+slope_deg,predictor
+aspect_deg,predictor
+plan_curvature,predictor
+profile_curvature,predictor
+TWI,predictor
+log_SPI,predictor
+dist_stream_m,predictor
+dist_river_m,predictor
+dist_road_m,predictor
+landcover,predictor
+ndvi_pre,predictor
+bsi_pre,predictor
+ndvi_trend_per_month,predictor
+clay_pct,predictor
+sand_pct,predictor
+silt_pct,predictor
+s1_asc_VV_pre,predictor
+s1_asc_VH_pre,predictor
+s1_asc_VHminusVV_pre,predictor
+s1_des_VV_pre,predictor
+s1_des_VH_pre,predictor
+s1_des_VHminusVV_pre,predictor
+bldg_count,exposure (impact layer only)
+bldg_area_m2,exposure (impact layer only)
+population,exposure (impact layer only)
+aspect_sin,predictor
+aspect_cos,predictor
+imerg_pix,ID / location / grouping
+rain_event_total_mm,rainfall trigger
+rain_antecedent_14d_mm,rainfall trigger
+rain_max24h_mm,rainfall trigger
+rain_max72h_mm,rainfall trigger
+peak24h_end_local,rainfall trigger
+warn_max_level,benchmark (official warnings)
+warn_days_L3,benchmark (official warnings)
+warn_first_L3_date,benchmark (official warnings)

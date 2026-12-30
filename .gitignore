@@ -1,0 +1,11 @@
+*.tif
+*.tiff
+*.zip
+*.gz
+*.parquet
+*.shp
+*.shx
+*.dbf
+*.kmz
+*.pdf
+.ipynb_checkpoints/
