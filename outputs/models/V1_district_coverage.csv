@@ -1,0 +1,7 @@
+district,valid_slope_cells,unosat_coverage_pct,landslide_cells,landslide_pct_of_slopes,used_in_training
+Badulla,2330870,68.6,9121,0.37,True
+Kandy,1901574,100.0,13647,0.65,True
+Kegalle,1672596,78.8,3611,0.21,True
+Matale,1382965,80.2,5298,0.35,True
+Nuwara Eliya,1785574,100.0,11101,0.61,True
+Ratnapura,2919071,93.2,49,0.0,False

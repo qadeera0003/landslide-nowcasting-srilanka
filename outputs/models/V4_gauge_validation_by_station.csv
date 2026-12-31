@@ -1,0 +1,10 @@
+product,station,days,r_daily,bias_pct,rmse_mm,POD,FAR
+CHIRPS,Kandy,143.0,0.27,21.36,10.24,0.6,0.4
+CHIRPS,Katunayake,83.0,0.14,11.45,12.46,0.67,0.44
+CHIRPS,Kurunegala,119.0,0.28,48.66,13.3,0.5,0.56
+GSMaP,Kandy,143.0,0.14,-21.31,12.0,0.44,0.4
+GSMaP,Katunayake,83.0,0.2,-29.89,12.31,0.58,0.43
+GSMaP,Kurunegala,119.0,0.34,-14.39,11.42,0.43,0.52
+IMERG,Kandy,143.0,0.21,7.0,10.69,0.67,0.4
+IMERG,Katunayake,83.0,0.16,9.08,13.26,0.75,0.5
+IMERG,Kurunegala,119.0,0.39,17.64,11.55,0.67,0.5

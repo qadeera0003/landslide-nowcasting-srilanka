@@ -1,0 +1,7 @@
+product,variable,Badulla,Kandy,Kegalle,Matale,Nuwara Eliya
+CHIRPS,rain_event_total_mm,0.0,0.0,0.0,0.0,0.0
+CHIRPS,rain_max24h_mm,0.0,0.0,0.0,0.0,0.0
+GSMaP,rain_event_total_mm,0.0,0.0,0.0,0.0,8.5
+GSMaP,rain_max24h_mm,0.0,0.0,0.0,0.0,0.0
+IMERG,rain_event_total_mm,0.0,0.0,0.0,0.0,0.0
+IMERG,rain_max24h_mm,0.0,0.0,0.0,0.0,0.0

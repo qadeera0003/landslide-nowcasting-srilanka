@@ -1,0 +1,6 @@
+size_class,landslide_cells,auc_ndvi_loss,pct_with_ndvi_drop_over_0_1
+1 cell (<=0.09 ha),26,0.726,38.5
+2-5 cells (<=0.45 ha),345,0.733,33.9
+6-20 cells (<=1.8 ha),3517,0.813,51.9
+>20 cells (>1.8 ha),35252,0.828,58.8
+non-landslide cells,198572,,6.0
