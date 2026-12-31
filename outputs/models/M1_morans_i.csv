@@ -1,0 +1,4 @@
+variable,morans_I,p_value
+Landslide label,0.612,0.005
+Residual: LGBM_static,0.49,0.005
+Residual: LGBM_static+rain,0.518,0.005

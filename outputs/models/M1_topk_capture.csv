@@ -1,0 +1,31 @@
+score,inspect_top_pct,landslides_captured_pct
+LR_static,5,17.1
+LR_static,10,30.3
+LR_static,20,50.4
+LR_static,30,64.2
+LR_static,50,82.5
+LGBM_static,5,16.9
+LGBM_static,10,29.2
+LGBM_static,20,47.5
+LGBM_static,30,61.3
+LGBM_static,50,79.7
+LGBM_static+rain,5,19.4
+LGBM_static+rain,10,32.9
+LGBM_static+rain,20,53.3
+LGBM_static+rain,30,67.4
+LGBM_static+rain,50,82.0
+DMC warnings (L3 days),5,8.2
+DMC warnings (L3 days),10,15.9
+DMC warnings (L3 days),20,32.4
+DMC warnings (L3 days),30,49.4
+DMC warnings (L3 days),50,74.5
+Slope only,5,10.3
+Slope only,10,19.8
+Slope only,20,34.4
+Slope only,30,45.9
+Slope only,50,65.3
+Random,5,5.2
+Random,10,10.1
+Random,20,20.3
+Random,30,30.4
+Random,50,50.5
